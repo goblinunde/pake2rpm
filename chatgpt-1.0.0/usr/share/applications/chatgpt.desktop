@@ -1,0 +1,9 @@
+[Desktop Entry]
+Categories=
+Comment=🤱🏻 Turn any webpage into a desktop app with Rust.
+Exec=pake-chatgpt
+StartupWMClass=pake-chatgpt
+Icon=pake-chatgpt
+Name=chatgpt
+Terminal=false
+Type=Application

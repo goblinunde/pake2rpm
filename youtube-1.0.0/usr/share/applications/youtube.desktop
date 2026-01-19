@@ -1,0 +1,9 @@
+[Desktop Entry]
+Categories=
+Comment=🤱🏻 Turn any webpage into a desktop app with Rust.
+Exec=pake-youtube
+StartupWMClass=pake-youtube
+Icon=pake-youtube
+Name=youtube
+Terminal=false
+Type=Application

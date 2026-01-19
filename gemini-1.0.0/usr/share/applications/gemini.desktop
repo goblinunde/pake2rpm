@@ -1,0 +1,9 @@
+[Desktop Entry]
+Categories=
+Comment=🤱🏻 Turn any webpage into a desktop app with Rust.
+Exec=pake-gemini
+StartupWMClass=pake-gemini
+Icon=pake-gemini
+Name=gemini
+Terminal=false
+Type=Application
